@@ -71,6 +71,6 @@
         </PackageReference>
     </ItemGroup>
     <Target Name="PostBuild" AfterTargets="PostBuildEvent">
-        <Copy SourceFiles="$(ProjectDir)item.json;$(TargetPath)" DestinationFolder="$(VtolDir)/@Mod Loader/Mods/StealthMod/"/>
+        <Copy SourceFiles="$(ProjectDir)item.json;$(ProjectDir)README.md;$(TargetPath)" DestinationFolder="$(VtolDir)/@Mod Loader/Mods/StealthMod/"/>
     </Target>
 </Project>
