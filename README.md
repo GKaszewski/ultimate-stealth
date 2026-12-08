@@ -1,4 +1,4 @@
-# Stealth
+# Ultimate stealth
 Power-fantasy mod for VTOL VR that makes your aircraft invisible to sensors. Only optical weapons (guns, visually aimed or laser/TV guided weapons) can still hit you.
 
 - Radar stealth: your radar cross-section is zero, so no radar can detect or lock you.
