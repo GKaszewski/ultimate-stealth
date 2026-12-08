@@ -1,0 +1,14 @@
+﻿{
+  "$schema": "https://gitlab.com/vtolvr-mods/ModLoader/-/raw/release/schema.json",
+  "Title": "StealthMod",
+  "Description": "Makes the player aircraft invisible to radar (zero RCS), hides its own radar emissions from RWRs and, optionally, to heat seekers. Only optical weapons can hit you.",
+  "PreviewImageUrl": "https://vtolvr-mods.com/static/img/Logo.png",
+  "Tags": [],
+  "PublishFieldId": 0,
+  "MetaData": {
+    "DllName": "StealthMod.dll",
+    "AllowLoadOnStart": true,
+    "ShowOnMainList": true,
+    "DllHash": ""
+  }
+}
