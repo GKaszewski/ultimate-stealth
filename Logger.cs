@@ -1,23 +1,19 @@
 ﻿using UnityEngine;
 
-namespace StealthMod.Main;
+namespace StealthMod;
 
-public class Logger
-{
+public class Logger {
     private static readonly string ModName = "StealthMod";
 
-    public static void Log(object message)
-    {
+    public static void Log(object message) {
         Debug.Log($"[{ModName}] [INFO]: {message.ToString()}");
     }
 
-    public static void LogWarn(object obj)
-    {
+    public static void LogWarn(object obj) {
         Debug.LogWarning($"[{ModName}] [WARN]: {obj}");
     }
 
-    public static void LogError(object message)
-    {
+    public static void LogError(object message) {
         Debug.LogError($"[{ModName}] [ERROR]: {message.ToString()}");
     }
 }
